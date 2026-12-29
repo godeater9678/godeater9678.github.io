@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://godeater9678.github.io/FourCatMonster-site/sitemap.xml
